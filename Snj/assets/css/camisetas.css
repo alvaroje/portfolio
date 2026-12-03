@@ -480,3 +480,11 @@ footer {
         gap: 0.5rem;
     }
 }
+
+body { min-height: 100vh; display: flex; flex-direction: column; background-color: #0a0a0a; }
+main { flex: 1; background: #0a0a0a; }
+.kit-roster { max-width: 70rem; margin: clamp(2rem, 5vw, 4rem) auto 0; color: #f1f8f1; }
+.kit-roster h2 { text-align: left; font-size: clamp(1.5rem, 3vw, 2.4rem); margin: 0 0 1rem; }
+.kit-roster ul { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 9rem), 1fr)); gap: .6rem; padding: 0; list-style: none; }
+.kit-roster li { display: flex; align-items: center; gap: .65rem; padding: .8rem; background: #14251d; border-top: 2px solid #46855e; }
+.kit-roster strong { color: #85e5a5; min-width: 2ch; font-size: 1.55rem; font-variant-numeric: tabular-nums; }

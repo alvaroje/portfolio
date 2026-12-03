@@ -332,3 +332,21 @@ footer {
         gap: 0.5rem;
     }
 }
+
+.club-story {
+    background: #102b21;
+    color: #f3f8f2;
+    display: grid;
+    grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
+    gap: clamp(2rem, 5vw, 5rem);
+    padding: clamp(2rem, 6vw, 6rem) max(5%, calc((100% - 78rem) / 2));
+    align-items: center;
+    text-align: left;
+}
+.club-copy h2 { color: #84e2a2; font-size: clamp(2rem, 4vw, 3.8rem); line-height: 1.05; }
+.club-copy p { margin: 1rem 0 0; line-height: 1.65; }
+.club-photos { display: grid; grid-template-columns: 2fr 1fr; gap: .6rem; align-items: end; }
+.club-photos img { display: block; width: 100%; height: auto; border-radius: .6rem; }
+@media (max-width: 760px) {
+    .club-story { grid-template-columns: 1fr; }
+}
